@@ -22,6 +22,13 @@ function AppleIcon() {
 
 const INTERVAL = 5500;
 
+const EDGE_FADE_GRADIENT =
+  "linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%)";
+const EDGE_FADE = {
+  maskImage: EDGE_FADE_GRADIENT,
+  WebkitMaskImage: EDGE_FADE_GRADIENT,
+} as const;
+
 export default function HeroSlider({
   episodes: items,
   latestId,
@@ -57,8 +64,8 @@ export default function HeroSlider({
       onMouseLeave={() => setPaused(false)}
     >
       {/* ── DESKTOP (md+) ─────────────────────────────────────── */}
-      <div className="hidden md:block max-w-7xl mx-auto px-6">
-        <div className="relative rounded-2xl overflow-hidden" style={{ height: "30rem" }}>
+      <div className="hidden md:block">
+        <div className="relative overflow-hidden" style={{ height: "30rem" }}>
           <AnimatePresence mode="wait" custom={direction} initial={false}>
             <motion.div
               key={ep.id}
@@ -72,15 +79,18 @@ export default function HeroSlider({
               transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
               className="absolute inset-0"
             >
-              {ep.imageUrl ? (
-                <Image src={ep.imageUrl} alt={ep.title} fill className="object-cover" unoptimized priority />
-              ) : (
-                <div className="absolute inset-0 bg-zinc-900" />
-              )}
-              <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/65 to-zinc-950/15" />
+              {/* La foto ocupa todo el ancho de la pantalla y sus bordes
+                  izquierdo y derecho se funden con el fondo. */}
+              <div className="absolute inset-0" style={EDGE_FADE}>
+                {ep.imageUrl ? (
+                  <Image src={ep.imageUrl} alt={ep.title} fill className="object-cover" unoptimized priority />
+                ) : (
+                  <div className="absolute inset-0 bg-zinc-900" />
+                )}
+                <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/65 to-zinc-950/15" />
+              </div>
 
-              {/* La foto ocupa todo el ancho del contenido (max-w-7xl); los
-                  textos quedan en una columna centrada con el ancho anterior. */}
+              {/* Los textos quedan en una columna centrada. */}
               <div className="absolute inset-y-0 inset-x-0 mx-auto w-full max-w-[60.75rem] z-20">
 
               {/* Badge: último episodio o fecha de publicación */}
