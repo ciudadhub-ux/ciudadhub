@@ -45,7 +45,6 @@ const CITY_COORDS: Record<string, [number, number]> = {
   "Rio de Janeiro": [-43.17, -22.91],
   "San Salvador": [-89.20,  13.70],
   "Santa Fe":     [-60.70,  -31.63],
-  "Santiago":     [-70.67,  -33.45],
   "Santiago de Chile": [-70.67, -33.45],
   "Silverstone":  [-1.03,   52.09],
   "Tallinn":      [24.75,   59.44],

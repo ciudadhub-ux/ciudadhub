@@ -102,7 +102,7 @@ export const episodes: Episode[] = [
     guestImageUrl2: "",
     guestAvatarSeed2: "",
     topics: ["Innovación", "Gov-Tech", "Desarrollo"],
-    city: "Santiago",
+    city: "Santiago de Chile",
     country: "Chile",
     appleUrl: "https://podcasts.apple.com/us/podcast/ecosistemas-urbanos-innovadores-gov-tech-y-talento/id1093603743?i=1000756742211",
     spotifyUrl: "https://open.spotify.com/episode/2uPljFpCx5JXOmM4eToiYF?si=hKMJQZfoS3C887xutXoFuw",
