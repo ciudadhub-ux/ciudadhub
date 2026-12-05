@@ -57,7 +57,7 @@ export default function HeroSlider({
       onMouseLeave={() => setPaused(false)}
     >
       {/* ── DESKTOP (md+) ─────────────────────────────────────── */}
-      <div className="hidden md:block pl-10 pr-3 max-w-5xl mx-auto">
+      <div className="hidden md:block max-w-7xl mx-auto px-6">
         <div className="relative rounded-2xl overflow-hidden" style={{ height: "30rem" }}>
           <AnimatePresence mode="wait" custom={direction} initial={false}>
             <motion.div
@@ -78,6 +78,10 @@ export default function HeroSlider({
                 <div className="absolute inset-0 bg-zinc-900" />
               )}
               <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/65 to-zinc-950/15" />
+
+              {/* La foto ocupa todo el ancho del contenido (max-w-7xl); los
+                  textos quedan en una columna centrada con el ancho anterior. */}
+              <div className="absolute inset-y-0 inset-x-0 mx-auto w-full max-w-[60.75rem] z-20">
 
               {/* Badge: último episodio o fecha de publicación */}
               {(ep.id === latestId || ep.date) && (
@@ -123,6 +127,7 @@ export default function HeroSlider({
                     </a>
                   )}
                 </div>
+              </div>
               </div>
             </motion.div>
           </AnimatePresence>
