@@ -43,7 +43,7 @@ export const episodes: Episode[] = [
     country: "Chile",
     appleUrl: "https://podcasts.apple.com/us/podcast/seguridad-energ%C3%A9tica-en-las-ciudades/id1093603743?i=1000805717734",
     spotifyUrl: "https://open.spotify.com/episode/3onb6nFCzEL3njGyP3R6oE?si=ZKc5qdJiSa-vNTnUBQ-1lw",
-    imageUrl: "/images/episodios/id%20108%20Mauro%20Rebolledo%20Sagredo%20-%20Seguridad%20energ%C3%A9tica%20en%20ciudades%20conectadas.webp",
+    imageUrl: "/images/episodios/id%20108%20Mauro%20Rebolledo%20Sagredo%20-%20Seguridad%20energ%C3%A9tica%20en%20las%20ciudades.webp",
     guestImageUrl: "/images/INVITADOS/Mauro%20Rebolledo%20Sagredo.webp",
     guestAvatarSeed: "maurorebolledosagred",
     date: "2026-12-04",
