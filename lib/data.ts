@@ -30,7 +30,7 @@ export interface TopicStat {
 export const episodes: Episode[] = [
   {
     id: 108,
-    title: "Seguridad energética en ciudades conectadas",
+    title: "Seguridad energética en las ciudades",
     quote: "Una ciudad inteligente sabe cómo funcionar mejor y una ciudad resiliente sabe cómo seguir funcionando cuando las cosas dejan de funcionar.",
     guest: "Mauro Rebolledo Sagredo",
     guestRole: "Ingeniero civil industrial y consultor internacional en energía",
