@@ -7,6 +7,10 @@ import PodcastJsonLd from "@/components/PodcastJsonLd";
 import { episodes, allTopics } from "@/lib/data";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
+// Slider de episodios destacados en la portada (solo escritorio).
+// Desactivado momentáneamente: volver a poner `true` para mostrarlo.
+const SHOW_HERO_SLIDER = false;
+
 export default function Home() {
   const topicNames = allTopics.map((t) => t.name);
 
@@ -32,7 +36,13 @@ export default function Home() {
         <h1 className="sr-only">
           {SITE_NAME} — {SITE_TAGLINE}
         </h1>
-        <Hero episodes={episodes} />
+        {SHOW_HERO_SLIDER ? (
+          <Hero episodes={episodes} />
+        ) : (
+          // Sin slider, este espaciador deja lugar al Nav fijo en escritorio
+          // (h-48), como lo hacía el padding superior del Hero.
+          <div className="hidden md:block md:h-52" aria-hidden />
+        )}
         <EpisodesSection episodes={episodes} topics={topicNames} />
         <TeamSection />
       </main>
