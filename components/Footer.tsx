@@ -74,7 +74,7 @@ export default function Footer() {
               className="flex items-center gap-2.5 text-zinc-400 hover:text-zinc-50 transition-colors text-sm"
             >
               <Envelope size={16} weight="fill" />
-              Contacto
+              contacto@ciudadhub.info
             </a>
           </div>
         </div>

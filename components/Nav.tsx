@@ -98,7 +98,8 @@ export default function Nav() {
             ))}
             <a
               href="mailto:contacto@ciudadhub.info"
-              aria-label="Email"
+              aria-label="Email: contacto@ciudadhub.info"
+              title="contacto@ciudadhub.info"
               className="text-zinc-500 hover:text-orange-400 transition-colors"
             >
               <Envelope size={26} weight="fill" />
@@ -171,7 +172,8 @@ export default function Nav() {
                 ))}
                 <a
                   href="mailto:contacto@ciudadhub.info"
-                  aria-label="Email"
+                  aria-label="Email: contacto@ciudadhub.info"
+                  title="contacto@ciudadhub.info"
                   className="text-zinc-500 hover:text-orange-400 transition-colors"
                 >
                   <Envelope size={22} weight="fill" />
