@@ -1,6 +1,7 @@
 import { SpotifyLogo, XLogo, InstagramLogo, FacebookLogo, Envelope } from "@phosphor-icons/react/dist/ssr";
 import { AppleIcon } from "./PodcastIcons";
 import FooterLogo from "./FooterLogo";
+import EmailLink from "./EmailLink";
 
 export default function Footer() {
   return (
@@ -69,13 +70,12 @@ export default function Footer() {
               <FacebookLogo size={16} weight="fill" />
               Facebook
             </a>
-            <a
-              href="mailto:contacto@ciudadhub.info"
+            <EmailLink
               className="flex items-center gap-2.5 text-zinc-400 hover:text-zinc-50 transition-colors text-sm"
             >
               <Envelope size={16} weight="fill" />
               contacto@ciudadhub.info
-            </a>
+            </EmailLink>
           </div>
         </div>
 
