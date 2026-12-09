@@ -148,6 +148,13 @@ export default function Nav() {
                     <Icon size={22} weight="fill" />
                   </a>
                 ))}
+                <a
+                  href="mailto:contacto@ciudadhub.info"
+                  aria-label="Email"
+                  className="text-zinc-500 hover:text-orange-400 transition-colors"
+                >
+                  <Envelope size={22} weight="fill" />
+                </a>
               </div>
             </div>
           </motion.div>
