@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import AnimatedLogo from "./AnimatedLogo";
-import { XLogo, InstagramLogo, FacebookLogo, List, X, Envelope } from "@phosphor-icons/react";
+import { XLogo, InstagramLogo, FacebookLogo, List, X, Envelope, SpotifyLogo, ApplePodcastsLogo } from "@phosphor-icons/react";
 import { AnimatePresence, motion } from "motion/react";
 
 const NAV_LINKS = [
@@ -18,6 +18,11 @@ const SOCIAL = [
   { href: "https://www.twitter.com/ciudadhub",   Icon: XLogo,         label: "Twitter"   },
   { href: "https://www.instagram.com/ciudadhub", Icon: InstagramLogo, label: "Instagram" },
   { href: "https://www.facebook.com/ciudadhub",  Icon: FacebookLogo,  label: "Facebook"  },
+];
+
+const PODCAST = [
+  { href: "https://podcasts.apple.com/us/podcast/ciudadhubs-tracks/id1093603743", Icon: ApplePodcastsLogo, label: "Apple Podcasts" },
+  { href: "https://open.spotify.com/show/3C1ry4r1XvOr1YSsWGvtMT",                 Icon: SpotifyLogo,       label: "Spotify"        },
 ];
 
 export default function Nav() {
@@ -77,26 +82,42 @@ export default function Nav() {
         </div>
 
         {/* Social + mail — desktop only */}
-        <div className="hidden md:flex items-center gap-4 pl-6 shrink-0">
-          {SOCIAL.map(({ href, Icon, label }) => (
+        <div className="hidden md:flex flex-col justify-center items-end gap-3 pl-6 shrink-0">
+          <div className="flex items-center gap-4">
+            {SOCIAL.map(({ href, Icon, label }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="text-zinc-500 hover:text-orange-400 transition-colors"
+              >
+                <Icon size={26} weight="fill" />
+              </a>
+            ))}
             <a
-              key={label}
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={label}
+              href="mailto:contacto@ciudadhub.info"
+              aria-label="Email"
               className="text-zinc-500 hover:text-orange-400 transition-colors"
             >
-              <Icon size={26} weight="fill" />
+              <Envelope size={26} weight="fill" />
             </a>
-          ))}
-          <a
-            href="mailto:contacto@ciudadhub.info"
-            aria-label="Email"
-            className="text-zinc-500 hover:text-orange-400 transition-colors"
-          >
-            <Envelope size={26} weight="fill" />
-          </a>
+          </div>
+          <div className="flex items-center gap-4">
+            {PODCAST.map(({ href, Icon, label }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Escuchar en ${label}`}
+                className="text-zinc-500 hover:text-orange-400 transition-colors"
+              >
+                <Icon size={26} weight="fill" />
+              </a>
+            ))}
+          </div>
         </div>
 
         {/* Hamburger — mobile only */}
@@ -155,6 +176,20 @@ export default function Nav() {
                 >
                   <Envelope size={22} weight="fill" />
                 </a>
+              </div>
+              <div className="flex items-center gap-5 pb-4">
+                {PODCAST.map(({ href, Icon, label }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Escuchar en ${label}`}
+                    className="text-zinc-500 hover:text-orange-400 transition-colors"
+                  >
+                    <Icon size={22} weight="fill" />
+                  </a>
+                ))}
               </div>
             </div>
           </motion.div>
