@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Link from "next/link";
 import AnimatedLogo from "./AnimatedLogo";
-import EmailLink from "./EmailLink";
 import { XLogo, InstagramLogo, FacebookLogo, List, X, Envelope, SpotifyLogo, ApplePodcastsLogo } from "@phosphor-icons/react";
 import { AnimatePresence, motion } from "motion/react";
 
@@ -100,13 +99,14 @@ export default function Nav() {
                 <Icon size={26} weight="fill" />
               </a>
             ))}
-            <EmailLink
+            <a
+              href="mailto:contacto@ciudadhub.info"
               aria-label="Email: contacto@ciudadhub.info"
               title="contacto@ciudadhub.info"
               className="text-zinc-500 hover:text-orange-400 transition-colors"
             >
               <Envelope size={26} weight="fill" />
-            </EmailLink>
+            </a>
           </div>
           <div className="flex items-center gap-4">
             {PODCAST.map(({ href, Icon, label }) => (
@@ -173,13 +173,14 @@ export default function Nav() {
                     <Icon size={22} weight="fill" />
                   </a>
                 ))}
-                <EmailLink
+                <a
+                  href="mailto:contacto@ciudadhub.info"
                   aria-label="Email: contacto@ciudadhub.info"
                   title="contacto@ciudadhub.info"
                   className="text-zinc-500 hover:text-orange-400 transition-colors"
                 >
                   <Envelope size={22} weight="fill" />
-                </EmailLink>
+                </a>
               </div>
               <div className="flex items-center gap-5 pb-4">
                 {PODCAST.map(({ href, Icon, label }) => (
