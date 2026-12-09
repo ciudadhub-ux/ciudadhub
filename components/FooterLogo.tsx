@@ -11,7 +11,7 @@ export default function FooterLogo() {
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       className="inline-block hover:opacity-80 transition-opacity"
     >
-      <AnimatedLogo width={69} height={80} className="h-20 w-auto" />
+      <AnimatedLogo width={136} height={159} className="h-[159px] w-auto" />
     </Link>
   );
 }

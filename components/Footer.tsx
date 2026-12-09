@@ -11,7 +11,7 @@ export default function Footer() {
             <div className="mb-5">
               <FooterLogo />
             </div>
-            <p className="text-zinc-600 text-sm">Desde 2016</p>
+            <p className="text-zinc-600 text-base uppercase tracking-[0.25em] -mr-[0.25em] w-fit">Desde 2016</p>
           </div>
 
           <div className="flex flex-col gap-2">
