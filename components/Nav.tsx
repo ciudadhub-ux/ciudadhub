@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
+import AnimatedLogo from "./AnimatedLogo";
 import { XLogo, InstagramLogo, FacebookLogo, List, X, Envelope } from "@phosphor-icons/react";
 import { AnimatePresence, motion } from "motion/react";
 
@@ -35,9 +35,7 @@ export default function Nav() {
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           className="flex items-center pr-4 md:pr-8 shrink-0"
         >
-          <Image
-            src="/logo.webp"
-            alt="Ciudad Hub Podcast"
+          <AnimatedLogo
             width={138}
             height={155}
             className="h-[75px] md:h-[155px] w-auto"

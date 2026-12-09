@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import AnimatedLogo from "./AnimatedLogo";
 import Link from "next/link";
 
 export default function FooterLogo() {
@@ -11,13 +11,7 @@ export default function FooterLogo() {
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       className="inline-block hover:opacity-80 transition-opacity"
     >
-      <Image
-        src="/logo.webp"
-        alt="Ciudad Hub Podcast"
-        width={69}
-        height={80}
-        className="h-20 w-auto"
-      />
+      <AnimatedLogo width={69} height={80} className="h-20 w-auto" />
     </Link>
   );
 }
