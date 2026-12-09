@@ -6,13 +6,16 @@ import AnimatedLogo from "./AnimatedLogo";
 import { XLogo, InstagramLogo, FacebookLogo, List, X, Envelope, SpotifyLogo, ApplePodcastsLogo } from "@phosphor-icons/react";
 import { AnimatePresence, motion } from "motion/react";
 
+// Poner en true para volver a mostrar "Blog" en el menú (la página /blog sigue publicada)
+const SHOW_BLOG_LINK = false;
+
 const NAV_LINKS = [
   { href: "/#episodios",          label: "Episodios",  desktopOnly: false },
   { href: "/invitados",           label: "Invitados",  desktopOnly: false },
   { href: "/invitados#ciudades",  label: "Ciudades",   desktopOnly: true  },
   { href: "/blog",                label: "Blog",       desktopOnly: false },
   { href: "/#equipo",             label: "Equipo",     desktopOnly: false },
-];
+].filter((l) => SHOW_BLOG_LINK || l.href !== "/blog");
 
 const SOCIAL = [
   { href: "https://www.twitter.com/ciudadhub",   Icon: XLogo,         label: "Twitter"   },
