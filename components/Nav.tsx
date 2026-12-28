@@ -13,6 +13,7 @@ const NAV_LINKS = [
   { href: "/#episodios",          label: "Episodios",  desktopOnly: false },
   { href: "/invitados",           label: "Invitados",  desktopOnly: false },
   { href: "/invitados#ciudades",  label: "Ciudades",   desktopOnly: true  },
+  { href: "/preguntas",           label: "Preguntas",  desktopOnly: false },
   { href: "/blog",                label: "Blog",       desktopOnly: false },
   { href: "/#equipo",             label: "Equipo",     desktopOnly: false },
 ].filter((l) => SHOW_BLOG_LINK || l.href !== "/blog");
