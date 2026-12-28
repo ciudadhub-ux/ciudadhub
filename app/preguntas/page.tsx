@@ -10,13 +10,13 @@ const DESCRIPTION =
   "Respuestas en audio extraídas de conversaciones de CiudadHub con especialistas urbanos, intendentes y gestores públicos.";
 
 export const metadata: Metadata = {
-  title: "Preguntas sobre gestión de ciudades",
+  title: "Q&A urbano",
   description: DESCRIPTION,
   alternates: { canonical: "/preguntas" },
   openGraph: {
     type: "website",
     url: "/preguntas",
-    title: "Preguntas sobre gestión de ciudades — CiudadHub",
+    title: "Q&A urbano — CiudadHub",
     description: DESCRIPTION,
     images: [OG_IMAGE],
   },

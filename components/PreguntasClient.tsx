@@ -117,13 +117,9 @@ export default function PreguntasClient({
         <p className="font-mono text-[11px] font-medium tracking-[0.12em] uppercase text-orange-500 mb-3">
           Archivo de respuestas · Desde {desde} · {totalEpisodios} episodios
         </p>
-        <h1 className="text-[32px] md:text-5xl leading-tight font-semibold tracking-tight text-zinc-50 mb-4">
-          Preguntas sobre gestión de ciudades
+        <h1 className="text-[32px] md:text-5xl leading-tight font-semibold tracking-tight text-zinc-50">
+          Q&amp;A urbano
         </h1>
-        <p className="text-base md:text-lg text-zinc-400 leading-relaxed max-w-2xl">
-          Respuestas en audio extraídas de conversaciones con especialistas urbanos,
-          intendentes y gestores públicos.
-        </p>
       </header>
 
       {/* Filtros por tema */}
